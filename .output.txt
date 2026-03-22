@@ -1,0 +1,208 @@
+[INFO] Scanning for projects...
+[INFO]
+[INFO] --------------------< de.alkhiami:conflunceBackend >--------------------
+[INFO] Building conflunceBackend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- resources:3.3.1:resources (default-resources) @ conflunceBackend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.13.0:compile (default-compile) @ conflunceBackend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO]
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ conflunceBackend ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO]
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ conflunceBackend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO]
+[INFO] --- surefire:3.2.5:test (default-test) @ conflunceBackend ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running de.alkhiami.confluncebackend.ArticleIntegrationTests
+22:29:55.308 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [de.alkhiami.confluncebackend.ArticleIntegrationTests]: ArticleIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+22:29:55.436 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration de.alkhiami.confluncebackend.ConflunceBackendApplication for test class de.alkhiami.confluncebackend.ArticleIntegrationTests
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.3.4)
+2026-03-16T22:29:56.001+01:00  INFO 9812 --- [conflunceBackend] [           main] d.a.c.ArticleIntegrationTests            : Starting ArticleIntegrationTests using Java 17 with PID 9812 (started by alial in C:\workspaces\oauth2\conflunceBackend)
+2026-03-16T22:29:56.003+01:00  INFO 9812 --- [conflunceBackend] [           main] d.a.c.ArticleIntegrationTests            : The following 1 profile is active: "test"
+2026-03-16T22:29:56.844+01:00  INFO 9812 --- [conflunceBackend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-16T22:29:56.917+01:00  INFO 9812 --- [conflunceBackend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 63 ms. Found 1 JPA repository interface.
+2026-03-16T22:29:57.765+01:00  INFO 9812 --- [conflunceBackend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-03-16T22:29:57.784+01:00  INFO 9812 --- [conflunceBackend] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-16T22:29:57.785+01:00  INFO 9812 --- [conflunceBackend] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-03-16T22:29:57.865+01:00  INFO 9812 --- [conflunceBackend] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-16T22:29:57.866+01:00  INFO 9812 --- [conflunceBackend] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1836 ms
+2026-03-16T22:29:58.179+01:00  INFO 9812 --- [conflunceBackend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-16T22:29:58.396+01:00  INFO 9812 --- [conflunceBackend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-03-16T22:29:58.399+01:00  INFO 9812 --- [conflunceBackend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-16T22:29:58.459+01:00  INFO 9812 --- [conflunceBackend] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:testdb (H2 2.2)
+2026-03-16T22:29:58.467+01:00  WARN 9812 --- [conflunceBackend] [           main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: H2 2.2.224 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.220.
+2026-03-16T22:29:58.496+01:00  INFO 9812 --- [conflunceBackend] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+2026-03-16T22:29:58.498+01:00  INFO 9812 --- [conflunceBackend] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.015s)
+2026-03-16T22:29:58.506+01:00  INFO 9812 --- [conflunceBackend] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+2026-03-16T22:29:58.560+01:00  INFO 9812 --- [conflunceBackend] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "PUBLIC": << Empty Schema >>
+2026-03-16T22:29:58.566+01:00  INFO 9812 --- [conflunceBackend] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "1 - Create Articles Table"
+2026-03-16T22:29:58.587+01:00  INFO 9812 --- [conflunceBackend] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.003s)
+2026-03-16T22:29:58.709+01:00  INFO 9812 --- [conflunceBackend] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-16T22:29:58.794+01:00  INFO 9812 --- [conflunceBackend] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-03-16T22:29:58.838+01:00  INFO 9812 --- [conflunceBackend] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-16T22:29:59.224+01:00  INFO 9812 --- [conflunceBackend] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-16T22:29:59.288+01:00  WARN 9812 --- [conflunceBackend] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-16T22:30:00.321+01:00  INFO 9812 --- [conflunceBackend] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-16T22:30:00.349+01:00  INFO 9812 --- [conflunceBackend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-16T22:30:00.675+01:00  WARN 9812 --- [conflunceBackend] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-16T22:30:01.220+01:00  INFO 9812 --- [conflunceBackend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 65437 (http) with context path '/'
+2026-03-16T22:30:01.229+01:00  INFO 9812 --- [conflunceBackend] [           main] d.a.c.ArticleIntegrationTests            : Started ArticleIntegrationTests in 5.619 seconds (process running for 6.735)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+Hibernate:
+    select
+        a1_0.id,
+        a1_0.content,
+        a1_0.created_at,
+        a1_0.title,
+        a1_0.updated_at
+    from
+        articles a1_0
+Hibernate:
+    insert
+    into
+        articles
+        (content, created_at, title, updated_at, id)
+    values
+        (?, ?, ?, ?, ?)
+2026-03-16T22:30:02.135+01:00  INFO 9812 --- [conflunceBackend] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-16T22:30:02.135+01:00  INFO 9812 --- [conflunceBackend] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-16T22:30:02.136+01:00  INFO 9812 --- [conflunceBackend] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+Hibernate:
+    select
+        a1_0.id,
+        a1_0.content,
+        a1_0.created_at,
+        a1_0.title,
+        a1_0.updated_at
+    from
+        articles a1_0
+    where
+        a1_0.id=?
+Hibernate:
+    update
+        articles
+    set
+        content=?,
+        title=?,
+        updated_at=?
+    where
+        id=?
+Hibernate:
+    select
+        a1_0.id,
+        a1_0.content,
+        a1_0.created_at,
+        a1_0.title,
+        a1_0.updated_at
+    from
+        articles a1_0
+Hibernate:
+    delete
+    from
+        articles
+    where
+        id=?
+Hibernate:
+    insert
+    into
+        articles
+        (content, created_at, title, updated_at, id)
+    values
+        (?, ?, ?, ?, ?)
+Hibernate:
+    select
+        a1_0.id,
+        a1_0.content,
+        a1_0.created_at,
+        a1_0.title,
+        a1_0.updated_at
+    from
+        articles a1_0
+    where
+        a1_0.id=?
+Hibernate:
+    select
+        a1_0.id,
+        a1_0.content,
+        a1_0.created_at,
+        a1_0.title,
+        a1_0.updated_at
+    from
+        articles a1_0
+Hibernate:
+    delete
+    from
+        articles
+    where
+        id=?
+Hibernate:
+    insert
+    into
+        articles
+        (content, created_at, title, updated_at, id)
+    values
+        (?, ?, ?, ?, ?)
+Hibernate:
+    select
+        count(*)
+    from
+        articles a1_0
+    where
+        a1_0.id=?
+Hibernate:
+    select
+        a1_0.id,
+        a1_0.content,
+        a1_0.created_at,
+        a1_0.title,
+        a1_0.updated_at
+    from
+        articles a1_0
+    where
+        a1_0.id=?
+Hibernate:
+    delete
+    from
+        articles
+    where
+        id=?
+Hibernate:
+    select
+        a1_0.id,
+        a1_0.content,
+        a1_0.created_at,
+        a1_0.title,
+        a1_0.updated_at
+    from
+        articles a1_0
+    where
+        a1_0.id=?
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.811 s -- in de.alkhiami.confluncebackend.ArticleIntegrationTests
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  11.125 s
+[INFO] Finished at: 2026-03-16T22:30:03+01:00
+[INFO] ------------------------------------------------------------------------
